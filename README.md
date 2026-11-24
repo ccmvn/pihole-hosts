@@ -43,8 +43,8 @@ See [maintenance](docs/maintenance.md) for safety checks, recovery and Synology 
 ## Source
 
 <!-- source:start -->
-- Upstream: [`ce25ce2`](https://github.com/StevenBlack/hosts/commit/ce25ce24d6dca08fa484612091a822bc93587086)
-- Blocked domains: 76,100; checksums in [source.json](source.json).
+- Upstream: [`81f6c19`](https://github.com/StevenBlack/hosts/commit/81f6c19b6ae322732879d119e5cbdd8f8bf6c52c)
+- Blocked domains: 81,672; checksums in [source.json](source.json).
 <!-- source:end -->
 
 Upstream credits and license notices are preserved in `hosts`. Modifications by ccmvn.
