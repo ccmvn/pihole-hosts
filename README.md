@@ -43,7 +43,7 @@ See [maintenance](docs/maintenance.md) for safety checks, recovery and Synology 
 ## Source
 
 <!-- source:start -->
-- Upstream: [`81f6c19`](https://github.com/StevenBlack/hosts/commit/81f6c19b6ae322732879d119e5cbdd8f8bf6c52c)
+- Upstream: [`1cdc93b`](https://github.com/StevenBlack/hosts/commit/1cdc93bfa0c5c939956ce0440f99cef4c4c40e95)
 - Blocked domains: 81,672; checksums in [source.json](source.json).
 <!-- source:end -->
 
