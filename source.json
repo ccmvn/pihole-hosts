@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "upstream_repository": "https://github.com/StevenBlack/hosts",
-  "upstream_commit": "5a2103f535b5f9661fbdb80e4f1b45c0f0f5fc85",
-  "upstream_url": "https://raw.githubusercontent.com/StevenBlack/hosts/5a2103f535b5f9661fbdb80e4f1b45c0f0f5fc85/hosts",
-  "upstream_sha256": "0f8f25f4f0425a6c157171a1a6b7a7546b1e5b811287f31626e4eb6c374d1466",
-  "generated_sha256": "43b8e1501b89a56bbeb388656a1aa06362ea86fd4e14cd3e2a2bc93c1164ae24",
-  "blocked_domains": 81679,
+  "upstream_commit": "30ecf3ecd9396174674aaa968135c6168864ebf6",
+  "upstream_url": "https://raw.githubusercontent.com/StevenBlack/hosts/30ecf3ecd9396174674aaa968135c6168864ebf6/hosts",
+  "upstream_sha256": "cc5dc3789a79e52e5db1e4c961d2c90688d9814f78a8635e77e967b637908e84",
+  "generated_sha256": "209292b5267ab45e5cd2036098b7cc894e848ff9c0fea76a3f30eab5538c5475",
+  "blocked_domains": 80604,
   "exceptions": [
     "ad.doubleclick.net",
     "googleadservices.com",
